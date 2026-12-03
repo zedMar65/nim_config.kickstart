@@ -16,6 +16,7 @@ return {
       local hl = vim.api.nvim_get_hl(0, { name = group, link = false })
       return hl and hl[attr] or nil
     end
+
     insert_left {
       'diagnostics',
       sources = { 'nvim_diagnostic' },

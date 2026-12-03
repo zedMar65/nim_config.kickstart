@@ -101,6 +101,7 @@ rtp:prepend(lazypath)
 package.path = package.path .. ';./lua/?.lua;./lua/?/init.lua'
 local plugins = require 'plugins'
 
+vim.g.floaterm_shell = 'SKIP_FETCH=1 zsh'
 require('lazy').setup(plugins, {
   ui = {
     -- If you are using a Nerd Font: set icons to an empty table which will use the
@@ -122,5 +123,8 @@ require('lazy').setup(plugins, {
     },
   },
 })
+
+require 'scripts/floaterm_compilation'
+
 -- The line beneath this is called `modeline`. See `:help modeline`
 -- vim: ts=2 sts=2 sw=2 et
